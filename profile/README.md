@@ -23,3 +23,4 @@ _More resources coming. We share what works for us, in the hope it helps you too
 ## Connect
 
 - [xtario.com](https://xtario.com)
+- team@xtario.com
